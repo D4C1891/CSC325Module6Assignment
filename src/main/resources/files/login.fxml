@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.csc325_firebase_webview_auth.view.LoginController"
+      alignment="CENTER" spacing="15"
+      style="-fx-background-color: #2C3E50;">
+    <padding><Insets top="60" bottom="60" left="60" right="60"/></padding>
+
+    <Label text="Student Manager" style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: white;"/>
+    <Label text="Sign In" style="-fx-font-size: 18px; -fx-text-fill: #3498DB;"/>
+
+    <TextField fx:id="emailField" promptText="Email" prefWidth="300"
+               style="-fx-background-radius: 5; -fx-padding: 10;"/>
+    <PasswordField fx:id="passwordField" promptText="Password" prefWidth="300"
+                   style="-fx-background-radius: 5; -fx-padding: 10;"/>
+
+    <Label fx:id="errorLabel" text="" style="-fx-text-fill: #E74C3C; -fx-font-size: 12px;"/>
+
+    <Button fx:id="loginButton" text="Sign In" onAction="#handleLogin" prefWidth="300"
+            style="-fx-background-color: #3498DB; -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 5; -fx-padding: 10;"/>
+
+    <Button text="Don't have an account? Register" onAction="#goToRegister" prefWidth="300"
+            style="-fx-background-color: transparent; -fx-text-fill: #BDC3C7; -fx-border-color: #BDC3C7; -fx-border-radius: 5; -fx-padding: 10;"/>
+</VBox>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+        <?import javafx.scene.layout.*?>
+        <?import javafx.scene.control.*?>
+        <?import javafx.scene.image.*?>
+        <?import javafx.geometry.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.csc325_firebase_webview_auth.view.SplashScreenController"
+      alignment="CENTER"
+      spacing="20"
+      style="-fx-background-color: #2C3E50;">
+
+    <padding><Insets top="60" bottom="60" left="60" right="60"/></padding>
+
+    <Label text="Welcome"
+           style="-fx-font-size: 48px; -fx-font-weight: bold; -fx-text-fill: white;"/>
+
+    <Label text="Student Manager"
+           style="-fx-font-size: 24px; -fx-text-fill: #3498DB;"/>
+
+</VBox>
